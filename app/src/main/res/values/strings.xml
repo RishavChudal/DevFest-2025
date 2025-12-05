@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">DevFest-2025</string>
+    <string name="title_activity_splash">SplashActivity</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="title_unauthorized_app_detected">Unauthorized App Detected</string>
+    <string name="message_unauthorized_app_detected">This app was not installed from Google Play Store and may pose security risks to your device and personal data. For your protection, we recommend uninstalling it immediately.</string>
+    <string name="title_potential_threat_detected">Potential Threat Detected</string>
+    <string name="message_potential_threat_detected">We have detected suspicious activity on your device that may compromise your security. Please take immediate action to protect your data.</string>
+</resources>
